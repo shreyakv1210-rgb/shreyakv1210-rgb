@@ -1,13 +1,14 @@
 # ☾ Shreya K V ✦
-*CS Student • Backend & Software Developer • Open to 2027 SWE Internships*
+*CS Student • Python Developer & Vibe Coder • Cybersecurity & AI/ML Enthusiast*
 
 ---
 
 ### ✦ About Me
-- 🔭 **Currently working on:** Software projects with Python & Java, backend dev, and open source
-- 🌱 **Currently learning:** Data structures, cloud labs, and system architecture
-- 💬 **Ask me about:** Python, Java, Linux, or building web apps
-- ⋆ **Vibe:** Coding under starlight
+- 🔭 **Currently working on:** Python projects, security labs, and AI-powered web apps
+- 🌱 **Currently learning:** Cybersecurity fundamentals, machine learning models, and network security
+- 💬 **Ask me about:** Python, AI/ML workflows, cybersecurity, or vibe coding
+- 💼 **Status:** Open to internships in Software Engineering, Cybersecurity, or AI/ML
+- ⋆ **Vibe:** Late-night vibe coding under starlight
 
 ---
 
@@ -15,15 +16,18 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | Python • Java • HTML/CSS • SQL |
-| **Tools & OS** | Git • GitHub • Linux • Docker • VS Code |
-| **Focus Areas** | Data Structures • Backend Development • Cloud |
+| **Languages** | Python • HTML/CSS • SQL |
+| **Tools** | Git • GitHub • Docker • VS Code |
+| **Focus Areas** | Cybersecurity • AI / Machine Learning • Vibe Coding |
+
+---
+
+### ✦ Current Focus
+- 🛡️ **Cybersecurity:** Exploring network security, threat analysis, and security fundamentals
+- 🤖 **AI / ML:** Experimenting with machine learning pipelines and AI-assisted development
+- 🚀 **Building:** Rapidly prototyping web apps and automation tools with Python
 
 ---
 
 ### ✦ Featured Focus
 > *"To the stars who listen—and the dreams that are answered."*
-### ✦ Current Focus
-- 🚀 **Building:** Backend applications and automation tools with Python & Java
-- 📚 **Practicing:** Data Structures & Algorithms for 2027 SWE internship prep
-- 🌐 **Exploring:** Open-source contributions and cloud deployment
