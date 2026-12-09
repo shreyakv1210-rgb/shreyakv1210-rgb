@@ -23,3 +23,7 @@
 
 ### ✦ Featured Focus
 > *"To the stars who listen—and the dreams that are answered."*
+### ✦ Current Focus
+- 🚀 **Building:** Backend applications and automation tools with Python & Java
+- 📚 **Practicing:** Data Structures & Algorithms for 2027 SWE internship prep
+- 🌐 **Exploring:** Open-source contributions and cloud deployment
