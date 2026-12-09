@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://vercel.app" />
+</div>
 
-<!--
-**shreyakv1210-rgb/shreyakv1210-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✦ About Me
+- 🔭 **Currently working on:** Backend projects, cloud labs, and automation scripts
+- 🌱 **Currently learning:** AWS, Docker, and system architecture
+- 💬 **Ask me about:** Python, Java, Linux, or building web apps
+- ✨ **Vibe:** Coding under starlight 🌙
+
+---
+
+### ✦ Tech Stack & Tools
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
+### ✦ Live Starlight Analytics
+<div align="center">
+  <img height="180em" src="https://vercel.app" />
+  <img height="180em" src="https://vercel.app" />
+</div>
+
+<div align="center">
+  <img src="https://demolab.com" />
+</div>
+
+<div align="center">
+  <img src="https://vercel.app" />
+</div>
