@@ -1,43 +1,25 @@
-<div align="center">
-  <img src="https://vercel.app" />
-</div>
-
-<p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-</p>
+# ☾ Shreya K V ✦
+*CS Student • Backend & Software Developer • Open to 2027 SWE Internships*
 
 ---
 
 ### ✦ About Me
-- 🔭 **Currently working on:** Backend projects, cloud labs, and automation scripts
-- 🌱 **Currently learning:** AWS, Docker, and system architecture
+- 🔭 **Currently working on:** Software projects with Python & Java, backend dev, and open source
+- 🌱 **Currently learning:** Data structures, cloud labs, and system architecture
 - 💬 **Ask me about:** Python, Java, Linux, or building web apps
-- ✨ **Vibe:** Coding under starlight 🌙
+- ⋆ **Vibe:** Coding under starlight
 
 ---
 
 ### ✦ Tech Stack & Tools
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python • Java • HTML/CSS • SQL |
+| **Tools & OS** | Git • GitHub • Linux • Docker • VS Code |
+| **Focus Areas** | Data Structures • Backend Development • Cloud |
 
 ---
 
-### ✦ Live Starlight Analytics
-<div align="center">
-  <img height="180em" src="https://vercel.app" />
-  <img height="180em" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <img src="https://demolab.com" />
-</div>
-
-<div align="center">
-  <img src="https://vercel.app" />
-</div>
+### ✦ Featured Focus
+> *"To the stars who listen—and the dreams that are answered."*
